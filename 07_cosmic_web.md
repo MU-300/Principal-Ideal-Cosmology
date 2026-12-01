@@ -23,19 +23,27 @@
 
 これらは完全直交分解の公理
 
-$$P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad P_1^2 = P_1, \qquad P_2^2 = P_2$$
+$$
+P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad P_1^2 = P_1, \qquad P_2^2 = P_2
+$$
 
 を満たす。$E_8$ の任意の格子点 $x \in \Lambda_{E_8}$ は
 
-$$x = P_1 x + P_2 x$$
+$$
+x = P_1 x + P_2 x
+$$
 
-と一意に分解されるが、$P_1 x$ を無制限に3次元空間へ射影（$\pi_3$）すると空間は一様に埋め尽くされてしまう。ここで、$P_2$ 側の直交補空間に受け入れ窓（Acceptance Window） $W$ を設定する。
+と一意に分解されるが、射影成分 $P_1 x$ を無制限に3次元空間へ射影（$\pi_3$）すると空間は一様に埋め尽くされてしまう。ここで、$P_2$ 側の直交補空間に受け入れ窓（Acceptance Window） $W$ を設定する。
 
-$$W = \left\{ y \in V_{\perp} \;\middle|\; r_{\text{void}} \le \|y\| \le r_{\text{wall}} \right\}$$
+$$
+W = \bigl\{ y \in V_{\perp} \;\bigm|\; r_{\text{void}} \le \|y\| \le r_{\text{wall}} \bigr\}
+$$
 
 この受け入れ窓 $W$ の外側にある自由度を離散的に消去（アポトーシス）することで、観測空間 $\mathbb{R}^3$ に実体化するノード集合 $\mathcal{S}$ が一意に決定される。
 
-$$\mathcal{S} = \left\{ \pi_3(P_1 x) \;\middle|\; x \in \Lambda_{E_8}, \ P_2 x \in W \right\}$$
+$$
+\mathcal{S} = \bigl\{ \pi_3(P_1 x) \;\bigm|\; x \in \Lambda_{E_8}, \; P_2 x \in W \bigr\}
+$$
 
 ---
 
