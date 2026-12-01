@@ -54,7 +54,7 @@ $$
 ### 7.3.1 離散フィラメント鎖と中心ボイドの形成
 
 ```{figure} images/e8_h4_cosmic_web_r092.png
-:name: fig-void1
+:name: fig-e8-h4-cosmic-web-r092
 :width: 95%
 
 **図 7.1：`bound = 3, r_void = 0.30, r_wall = 0.92, link_radius = 0.52` における $E_8 \to H_4$ 直交射影。** 薄い受け入れ窓のもとでは、高次の長大なルートベクトルを含めても中央破線円（`CENTRAL VOID`）の内部にはノードが1つも侵入せず、外縁に離散的なフィラメント鎖と60度対称の最小単体クラスターが析出する。
