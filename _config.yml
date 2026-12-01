@@ -1,0 +1,25 @@
+title: "単項イデアルによる数理モデル宇宙論"
+author: "MU-300 (Jayhawk)"
+copyright: "CC0 1.0 Universal (Public Domain)"
+logo: "images/void2.png"
+
+# Google Colab ノートブック(.ipynb)をそのまま載せる際、GitHub上で再実行せず保存済み出力を使う設定
+execute:
+  execute_notebooks: off
+
+# GitHubリポジトリ連携（右上にGitHubリンクやColab起動ボタンを自動表示）
+repository:
+  url: https://github.com/MU-300/Monomial-Ideal-Cosmology
+  branch: main
+
+html:
+  use_repository_button: true
+  use_issues_button: false
+  home_page_in_navbar: true
+
+# 数式（$$ ... $$ と $ ... $）を綺麗に描画する設定
+parse:
+  myst_enable_extensions:
+    - dollarmath
+    - amsmath
+    - colon_fence
