@@ -1,0 +1,21 @@
+format: jb-book
+root: intro
+parts:
+  - caption: 第I部：代数と幾何の公理系
+    chapters:
+      - file: 01_overview
+      - file: 02_coxeter_hopf
+  - caption: 第II部：現代物理学の再構築
+    chapters:
+      - file: 03_standard_model
+      - file: 04_general_relativity
+  - caption: 第III部：宇宙の創発と循環
+    chapters:
+      - file: 05_self_loop
+      - file: 06_cmb
+      - file: 07_cosmic_web
+      - file: 08_bigbang_alternatives
+  - caption: 第IV部：太陽系・生命・そして空間認識へ
+    chapters:
+      - file: 09_solar_plasma
+      - file: 10_observer_conclusion
