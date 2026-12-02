@@ -1,0 +1,117 @@
+/* =========================================================
+   B5判 両面印刷・書籍組版用カスタムスタイル (_static/custom.css)
+   対象: 『単項イデアルによる数理モデル宇宙論』
+   ========================================================= */
+
+@media print {
+  /* 1. 用紙サイズ（JIS B5）と両面印刷用の余白（ノド側を広めに確保） */
+  @page {
+    size: B5 portrait;
+    margin-top: 18mm;
+    margin-bottom: 18mm;
+    margin-left: 16mm;
+    margin-right: 16mm;
+  }
+
+  /* 左ページ（偶数ページ）：右側がノド（綴じ代） */
+  @page :left {
+    margin-left: 14mm;
+    margin-right: 20mm;
+  }
+
+  /* 右ページ（奇数ページ）：左側がノド（綴じ代） */
+  @page :right {
+    margin-left: 20mm;
+    margin-right: 14mm;
+  }
+
+  /* 2. 印刷時に不要なナビゲーション・ボタン類を非表示 */
+  .bd-header,
+  .bd-sidebar-primary,
+  .bd-sidebar-secondary,
+  .prev-next-area,
+  .bd-footer-article,
+  .bd-footer,
+  button.copybtn {
+    display: none !important;
+  }
+
+  /* 3. 本文エリアをB5用紙幅いっぱいに展開 */
+  .bd-main .bd-content .bd-article-container {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  body {
+    font-size: 9.5pt;
+    line-height: 1.65;
+    color: #111111 !important;
+    background: #ffffff !important;
+  }
+
+  /* 4. 章タイトル（h1）の直前で自動的に改ページ（各章を新しいページから開始） */
+  h1 {
+    page-break-before: always;
+    break-before: page;
+    font-size: 16pt;
+    border-bottom: 1.5pt solid #222222;
+    padding-bottom: 4pt;
+    margin-bottom: 12pt;
+  }
+
+  /* 最初のページ（表紙・序文）の直前では改ページしない */
+  .bd-article > section:first-child > h1:first-child {
+    page-break-before: avoid;
+    break-before: avoid;
+  }
+
+  /* 5. 見出し（h2, h3）の直後で改ページされるのを防止（見出し孤立防止） */
+  h2, h3, h4 {
+    page-break-after: avoid;
+    break-after: avoid;
+    margin-top: 14pt;
+    margin-bottom: 6pt;
+  }
+
+  /* 6. 数式ブロック・比較表・図版の途中分断を防止 */
+  .math,
+  .MathJax_Display,
+  mjx-container[display="true"],
+  table,
+  figure,
+  blockquote {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* 7. 比較表の罫線と網掛けをB5紙面向けに引き締め */
+  table {
+    width: 100% !important;
+    border-collapse: collapse;
+    font-size: 8.5pt;
+    line-height: 1.45;
+    margin: 10pt 0;
+  }
+
+  th, td {
+    border: 0.6pt solid #555555 !important;
+    padding: 5pt 6pt !important;
+  }
+
+  th {
+    background-color: #efefef !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* 8. 図版（PNG画像）がB5ページからはみ出さないよう自動調整 */
+  img {
+    max-width: 92% !important;
+    max-height: 170mm !important;
+    height: auto !important;
+    display: block;
+    margin: 8pt auto;
+  }
+}
