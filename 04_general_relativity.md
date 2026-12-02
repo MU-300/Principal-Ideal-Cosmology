@@ -2,6 +2,7 @@
 
 * **著者:** MU-300 (Jayhawk)
 * **ライセンス:** CC0 1.0 Universal (Public Domain)
+* **対応図版:** `images/mercury_perihelion_precession.png`
 
 ---
 
@@ -74,10 +75,10 @@ $$
 \Delta\varphi = 2 \int_{-\infty}^{+\infty} \frac{\kappa b}{(b^2 + x^2)^{3/2}} \, dx = 2\kappa b \left[ \frac{x}{b^2 \sqrt{b^2 + x^2}} \right]_{-\infty}^{+\infty} = \frac{4\kappa}{b}
 $$
 
-ここで、通常の幾何学的結合定数を $\tilde{\kappa} = 2\kappa$ （すなわち $GM/c^2$ に対応し、シュワルツシルト半径 $r_s = 2\tilde{\kappa}$ に対して $\Delta\varphi = \frac{2 r_s}{b} = \frac{4GM}{c^2 b}$ ）とおき、または結合パラメータ自体を $\kappa_{\text{eff}} = 2\kappa$ として規格化すれば、一般相対性理論の古典的結果と完全に一致する偏向角
+結合パラメータを $\kappa_{\text{eff}} = 2\kappa$ として規格化すれば、一般相対性理論の古典的結果と完全に一致する偏向角
 
 $$
-\Delta\varphi = \frac{2\kappa_{\text{eff}}}{b} \qquad \left( \kappa_{\text{eff}} = \frac{2GM}{c^2} = r_s \right)
+\Delta\varphi = \frac{2\kappa_{\text{eff}}}{b}
 $$
 
 が導かれる。これは「空間というゴム膜が凹んだ」ためではなく、**射影グラム行列 $G_{ij}$ の非一様性によってフレームレート $C_n$ の位相格子が局所的に密になり、離散ステップのホロノミー角が回転した結果**である。
@@ -106,7 +107,7 @@ $$
 
 この係数 $3$ は、3次元空間の直交3軸（純虚四元数 $i, j, k$ ）のそれぞれが動径方向（スカラー軸 $1$ ）と直交射影 $P_1 P_2 = 0$ を保ちながら位相回転を清算する際の**3軸自由度の総和（次元数 $d = 3$ ）**に由来する。
 
-### 4.5.2 近日点移動角 $\Delta\varpi = \frac{3\pi\kappa}{a(1 - e^2)}$ の厳密導出
+### 4.5.2 近日点移動角 $\Delta\varpi = \frac{3\pi\kappa}{a(1 - e^2)}$ の厳密導出と数値検証
 
 1次解 $u_0(\theta) = \frac{1}{p}(1 + e \cos\theta)$ を上記の2次非可換項 $3\kappa u^2$ へ代入し、軌道1周（ $\theta: 0 \to 2\pi$ ）で永年的に蓄積する共鳴項（ $\cos\theta$ に比例する位相ドリフト成分）を抽出すると、
 
@@ -127,6 +128,13 @@ $$
 $$
 
 となる。従来の天文学で「1世紀あたり約43秒角」と表記される数値も、人間定義の時計による計量ではなく、**地球と水星の無次元公転周期比（ギア比 $T_{\text{Earth}} / T_{\text{Mercury}} \approx 4.152$ ）の $100$ サイクル分（約 $415.2$ 公転ループ）にわたってこの位相スキューが累積した結果（ $0.1035\text{ 秒角} \times 415.2 \approx 43.0\text{ 秒角}$ ）**にほかならない。
+
+```{figure} images/mercury_perihelion_precession.png
+:name: fig-mercury-perihelion-precession
+:width: 95%
+
+**図 4.1：射影グラム行列 $G_{ij}$ の勾配と非可換 $C_n$ ホロノミーによる水星の近日点移動。** （左）離散位相ステップ更新に伴う楕円軌道長軸の歳差回転（視覚化のため結合係数 $\kappa$ を拡大）。（右）水星の公転サイクル数 $N$ に対する累積近日点移動角の線形スケーリングと、地球・水星公転周期比（ギア比 $4.152 \times 100 \approx 415.2$ サイクル）における $43.0$ 秒角の再現。
+```
 
 ---
 
