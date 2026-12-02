@@ -9,7 +9,7 @@
 2. **H. S. M. Coxeter**, *Regular Polytopes*, 3rd ed., Dover Publications, 1973.
    （4次元正多胞体・600胞体・120胞体およびコクセター群の鏡映対称性）
 3. **Veit Elser and Neil J. A. Sloane**, "A highly symmetric four-dimensional quasicrystal", *Journal of Physics A: Mathematical and General*, Vol. 20, No. 18, pp. 6161–6167, 1987.
-   （$E_8$ 格子から黄金比 $\phi$ を介した2つの直交する4次元 $H_4$ 不変部分空間へのカット・アンド・プロジェクト射影構成）
+   （ $E_8$ 格子から黄金比 $\phi$ を介した2つの直交する4次元 $H_4$ 不変部分空間へのカット・アンド・プロジェクト射影構成）
 
 ---
 
