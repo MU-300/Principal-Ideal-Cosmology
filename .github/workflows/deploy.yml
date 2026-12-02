@@ -30,11 +30,11 @@ jobs:
       - name: Install Jupyter Book
         run: |
           pip install --upgrade pip
-          pip install jupyter-book ghp-import
+          pip install "jupyter-book<2.0" ghp-import
 
       - name: Build Jupyter Book
         run: |
-          jupyter-book build--html
+          jupyter-book build .
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -44,7 +44,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '_build/site/public'
+          path: '_build/html'
 
   deploy:
     environment:
