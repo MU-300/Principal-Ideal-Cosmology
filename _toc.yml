@@ -19,3 +19,7 @@ parts:
     chapters:
       - file: 09_solar_plasma
       - file: 10_observer_conclusion
+  - caption: 付録・巻末資料
+    chapters:
+      - file: appendix_stellar_lock
+      - file: references
