@@ -1,6 +1,6 @@
 # 第8章：ビッグバン由来とされる他現象の読み替え
 
-* **著者:** MU-300 (Jayhawk)
+* **著者:** 水野 守明
 * **ライセンス:** CC0 1.0 Universal (Public Domain)
 * **関連白書:** `Discrete-Cosmological-Projection-Architecture` / `Discrete-PP-Chain-Neutrino-Phase-Model` (GitHub MU-300)
 

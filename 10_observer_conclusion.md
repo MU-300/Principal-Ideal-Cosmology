@@ -1,6 +1,6 @@
 # 第10章：観測者の立ち位置と結び
 
-* **著者:** MU-300 (Jayhawk)
+* **著者:** 水野 守明
 * **ライセンス:** CC0 1.0 Universal (Public Domain)
 * **関連白書:** `4d-quaternion-spatial-modulation` / `Higher-Order-Phase-Coupling` (GitHub MU-300)
 

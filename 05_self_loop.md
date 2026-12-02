@@ -1,6 +1,6 @@
 # 第5章：自己ループと宇宙の循環構造
 
-* **著者:** MU-300 (Jayhawk)
+* **著者:** 水野 守明
 * **ライセンス:** CC0 1.0 Universal (Public Domain)
 * **関連白書:** `Rotating-Black-Hole-Geometric-Map` / `Higher-Order-Phase-Coupling` (GitHub MU-300)
 

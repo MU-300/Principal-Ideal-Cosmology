@@ -1,6 +1,6 @@
 # 第2章：フレームレート $C_n$ 、コクセター群、ホップ束
 
-* **著者:** MU-300 (Jayhawk)
+* **著者:** 水野 守明
 * **ライセンス:** CC0 1.0 Universal (Public Domain)
 * **対応図版:** `images/cn_sampling_afterimage.png`, `images/h4_hopf_simulation.png`
 

@@ -1,6 +1,6 @@
 # 第7章：銀河フィラメントとボイド ― $E_8 \to H_4$ 射影による大規模構造
 
-* **著者:** MU-300 (Jayhawk)
+* **著者:** 水野 守明
 * **ライセンス:** CC0 1.0 Universal (Public Domain)
 * **対応図版:** `images/e8_h4_cosmic_web_r092.png`, `images/e8_h4_cosmic_web_r135.png`
 

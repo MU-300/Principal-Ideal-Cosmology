@@ -2,7 +2,7 @@
 **― 直交射影・コクセター群・ホップ束が描き出す離散宇宙の設計図 ―**
 
 * **English Title:** *Principal Ideal Cosmology: A Discrete Algebraic Architecture via Orthogonal Projections, Coxeter Groups, and Hopf Bundles*
-* **著者:** MU-300 (Jayhawk)
+* **著者:** 水野 守明
 * **ライセンス:** CC0 1.0 Universal (Public Domain)
 
 ---

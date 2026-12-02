@@ -1,6 +1,6 @@
 # 付録 A：恒星核融合サイクルの離散位相ロック数と階層分岐モデル
 
-* **著者:** MU-300 (Jayhawk)
+* **著者:** 水野 守明
 * **ライセンス:** CC0 1.0 Universal (Public Domain)
 * **関連章:** 第3章（`03_standard_model.md`）・第9章（`09_solar_plasma.md`）
 
