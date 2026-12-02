@@ -67,3 +67,10 @@
   * 最小共通基底ロック単位（ $24$ ）、太陽の基準フレーム（ $720$ ）、および全核融合恒星の階層分岐（ $24 \to 120 \to 720 \to 1440 \to 2160$ ）の純粋代数的導出。
 * **巻末資料（ `references.md` ）**
   * 数学的基礎文献（John H. Conway & Derek A. Smith *On Quaternions and Octonions* ほか）、著者の先行白書リポジトリ群、および AI エージェントとの共同検証体制の記録。
+ 
+## 読者からのご質問・議論の受け付け
+
+本書の内容に関するご質問、数理モデルの検証に関するご意見、誤植のご報告などは、以下の窓口にて受け付けております。
+
+- **理論に関するご質問・議論**: [GitHub Discussions](https://github.com/MU-300/Principal-Ideal-Cosmology/discussions)
+- **誤植・数式表記のご指摘**: [GitHub Issues](https://github.com/MU-300/Principal-Ideal-Cosmology/issues)（各ページ右上の GitHub アイコンからも直接投稿できます）
