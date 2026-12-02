@@ -23,3 +23,6 @@ parse:
     - dollarmath
     - amsmath
     - colon_fence
+sphinx:
+  config:
+    numfig: true
