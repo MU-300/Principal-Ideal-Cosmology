@@ -115,3 +115,16 @@
     margin: 8pt auto;
   }
 }
+
+/* 9. 数式（MathJax）の上下文字欠け防止 */
+mjx-container[jax="CHTML"] {
+  padding-top: 0.25em !important;
+  padding-bottom: 0.15em !important;
+  overflow: visible !important;
+}
+
+mjx-container[jax="CHTML"][display="true"] {
+  padding-top: 0.4em !important;
+  padding-bottom: 0.4em !important;
+  overflow: visible !important;
+}
