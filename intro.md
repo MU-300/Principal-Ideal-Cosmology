@@ -1,4 +1,4 @@
-![Principal Ideal Cosmology](images/principal_ideal_cosmology_cover.png)
+![Principal Ideal Cosmology](images/principal_ideal_cosmology_cover.jpg)
 
 # 単項イデアルによる数理モデル宇宙論
 **― 直交射影・コクセター群・ホップ束が描き出す離散宇宙の設計図 ―**
