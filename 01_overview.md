@@ -1,6 +1,7 @@
 # 第1章：数理モデルの概要 ― なぜ「単項イデアル（Principal Ideal）」なのか
 
 * **著者:** 水野 守明
+* [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467395.svg)](https://doi.org/10.5281/zenodo.25467395)
 * **ライセンス:** CC0 1.0 Universal (Public Domain)
 
 ---
